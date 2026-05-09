@@ -1,0 +1,25 @@
+
+#profile{
+    border: 1px solid black;
+    width: 60%;
+    margin-left: 20%;
+    text-align: center;
+    background-color:navy;
+    color: white; 
+}
+#name{
+  font-family: sans-serif;
+    margin-left: 20%;
+    
+}
+#info{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 20%;
+}
+button{
+    background-color: orangered;
+    margin-left: 20%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   border-radius: 6%;
+}
+
